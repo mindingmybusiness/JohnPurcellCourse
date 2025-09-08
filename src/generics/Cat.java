@@ -1,9 +1,9 @@
 package generics;
 
 
-public class Creature {
+public class Cat {
 	private String name;
-	public Creature(String name) {
+	public Cat(String name) {
 		this.name = name;
 	}
 	@Override
@@ -12,17 +12,17 @@ public class Creature {
 	}
 }
 
-class Mammal extends Creature{
+class Mammal extends Cat{
 
 	public Mammal(String name) {
 		super(name);
 	}
 	
 }
-class Cat extends Mammal{
-
-	public Cat(String name) {
-		super(name);
-	}
-	
-}
+//class Cat extends Mammal{
+//
+//	public Cat(String name) {
+//		super(name);
+//	}
+//	
+//}
