@@ -31,5 +31,9 @@ public class Array<E> {
 		return sb.toString();
 	}
 	
+	public int size() {
+		return this.array.length;
+	}
+	
 	
 }
